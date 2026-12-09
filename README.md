@@ -22,7 +22,7 @@
 - **Auto-Start on Permission Grant:** Granting Android Accessibility permission automatically enables SkipLye and starts monitoring—with a single **Stop SkipLye** control inside the app.
 - **Live Floating Reels Counter:** Lightweight top-center **`Reels`** counter pill visible while browsing Instagram.
 - **30-Day Analytics:** Local SQLite statistics tracking daily Reels watched, ads detected, ads skipped, and 7D/30D focus trends.
-- **Privacy-First:** Never reads direct messages, passwords, account handles, checkout screens, or apps outside `com.instagram.android`. See [PRIVACY.md](PRIVACY.md).
+- **Privacy-First:** Never reads direct messages, passwords, account handles, checkout screens, or apps outside `com.instagram.android`. See [PRIVACY.md](PRIVACY.md) or the [Privacy Policy Page](https://krishnaborude2.github.io/Skiply/privacy.html).
 
 ---
 
