@@ -1,7 +1,7 @@
 # SkipLye — Privacy Policy
 
 ## 1. Offline-First Architecture & Update Check
-SkipLye runs all Instagram ad detection, swipe control, and 30-day analytics completely offline on your device. The application does not integrate Firebase, analytics SDKs, advertising SDKs, or any custom backend server. The only optional network request is checking GitHub Releases (`api.github.com/repos/krishnaborude2/Skiply/releases/latest`) when opening the app to notify you of newer releases; zero personal data or usage statistics are transmitted.
+SkipLye runs all Instagram ad detection, swipe control, and 30-day analytics completely offline on your device. The application does not integrate Firebase, analytics SDKs, advertising SDKs, or any custom backend server. The only optional network request is checking GitHub Releases (`api.github.com/repos/krishnaborude2/Skiply/releases/latest`) to notify you when a mandatory production update is available (pre-releases are ignored); zero personal data or usage statistics are transmitted.
 
 ## 2. Accessibility Data Processed in Memory
 When enabled and Instagram (`com.instagram.android`) is in the foreground, SkipLye inspects visible accessibility labels in memory solely to check whether the active view displays **"Sponsored"**, **"Paid partnership"**, **"Ad"**, or **"Ads"** disclosures (and counts distinct Reels watched for the optional floating counter). Node trees are discarded immediately after evaluation and are never written to disk or transmitted.
