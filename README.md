@@ -5,7 +5,7 @@
 
   <p>
     <a href="https://github.com/krishnaborude2/Skiply/releases/latest">
-      <img src="https://img.shields.io/badge/Download-Latest%20APK-7C4DFF?style=for-the-badge&logo=android&logoColor=white" alt="Download Latest APK" />
+      <img src="https://img.shields.io/badge/Download-v1.0.1%20APK-7C4DFF?style=for-the-badge&logo=android&logoColor=white" alt="Download Latest APK" />
     </a>
   </p>
 </div>
@@ -16,27 +16,30 @@
 
 **SkipLye** works alongside Instagram's built-in Reels Auto Scroll feature. When Instagram displays a confirmed advertisement disclosure (**Sponsored**, **Paid partnership**, **Ad**, or **Ads** grid), SkipLye performs a single skip gesture—leaving normal Reels untouched.
 
-- **100% Offline:** No Firebase, no analytics SDKs, no remote servers, and no internet permission required.
-- **Live Floating Reels Counter:** Lightweight top-center overlay pill showing your live Reels count while browsing Instagram.
-- **30-Day Analytics:** Local SQLite statistics tracking daily Reels watched, ads detected, ads skipped, and session focus trends.
-- **Surface Controls:** Enabled for Reels by default, with optional toggles for Stories (horizontal skip) and Home Feed ads.
+### Key Features
+- **Auto-Start on Permission Grant (`v1.0.1`):** Granting Android Accessibility permission automatically enables SkipLye and starts your session—with a single **Stop SkipLye** control inside the app.
+- **In-App Update Alert (`v1.0.1`):** Automatically notifies installed users when a newer GitHub release is published.
+- **Automatic Ad Skipping:** Detects visible **Sponsored**, **Paid partnership**, **Ad**, and **Ads** disclosures in Reels by default, plus optional toggles for **Stories** and **Home Feed**.
+- **Live Floating Reels Counter:** Lightweight top-center **`Reels`** counter pill visible while browsing Instagram.
+- **30-Day Analytics:** Local SQLite statistics tracking daily Reels watched, ads detected, ads skipped, and 7D/30D focus trends.
 - **Privacy-First:** Never reads direct messages, passwords, account handles, checkout screens, or apps outside `com.instagram.android`. See [PRIVACY.md](PRIVACY.md).
 
 ---
 
-## Download & Install (`v1.0.0`)
+## Download & Install (`v1.0.1`)
 
-1. Download **`SkipLye-v1.0.0.apk`** from the [**Latest Release**](https://github.com/krishnaborude2/Skiply/releases/latest).
-2. Open the `.apk` file on your Android device (Android 7.0 / API 24 or higher) and allow installation from your browser/file manager if prompted.
-3. Open **SkipLye**, review the **Permissions** disclosure, check **"I understand and consent"**, and enable **SkipLye Ad-Skip Companion** in **Android Settings → Accessibility**.
-4. Return to **SkipLye**, tap **Enable SkipLye**, and open Instagram Reels!
+1. Download **`SkipLye-v1.0.1.apk`** from [**Latest Release**](https://github.com/krishnaborude2/Skiply/releases/latest).
+2. **Install options:**
+   - **Recommended (`ADB` via PC):** Run `adb install -r SkipLye-v1.0.1.apk` (avoids Google Play Protect browser sideload warnings and Android 13+ Restricted Settings).
+   - **Browser/Chrome Install:** On phones with Google Play Protect Enhanced Fraud Protection, browser installs of Accessibility apps require temporarily pausing Play Protect scanning in **Play Store → Play Protect → Settings**, installing the APK, re-enabling Play Protect, and allowing **Restricted Settings** under **Android Settings → Apps → SkipLye → ⋮**.
+3. Enable **SkipLye Ad-Skip Companion** in **Android Settings → Accessibility** — monitoring starts automatically!
 
 ---
 
-## Release Verification (`v1.0.0`)
+## Release Verification (`v1.0.1`)
 
-- **Package ID:** `io.github.krishnaborude2.skiplye`
-- **APK File:** `SkipLye-v1.0.0.apk` (`49.5 MB` / `51,861,384` bytes)
-- **APK SHA-256:** `652E66E722804E53CEFD4A0BFF3A2AD55DA4583E3E97F7F047B4E14F450D5A6F`
+- **Package ID:** `io.github.krishnaborude2.skiplye` (`versionCode 2`, `versionName 1.0.1`)
+- **APK File:** `SkipLye-v1.0.1.apk` (`50.6 MB` / `53,106,696` bytes)
+- **APK SHA-256:** `E186A2A5FE1791ABF90E36C29319C7C9C4F18D8BAC5613D155EA57AD413D74FB`
 - **Signing Certificate SHA-256:** `c3d47d0901d0ef7171bd0a0c1bb6cc4c3fa4a12b0217710091672c62732c415f`
 - **Minimum Android Version:** Android 7.0 (API 24)
